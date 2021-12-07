@@ -28,4 +28,4 @@ Welcome to the marine-evolution-docs Wiki!
 
 * Windows/Mac/Linux - Filezilla Client [https://filezilla-project.org/download.php?type=client](https://filezilla-project.org/download.php?type=client)
 
-These are my recommendation but any FTP client should be fine, including Mac/Linux built-in
+These are my recommendation but any FTP client should be fine, including Mac/Linux built-in.
