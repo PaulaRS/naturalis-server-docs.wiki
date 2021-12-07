@@ -24,7 +24,7 @@ Welcome to the marine-evolution-docs Wiki!
 
 # FTP client - transfers files to/from the server
 
-* Mac/Linux - Cyberduck Client [https://cyberduck.io/](https://cyberduck.io/)
+* Mac/Windows - Cyberduck Client [https://cyberduck.io/](https://cyberduck.io/)
 
 * Windows/Mac/Linux - Filezilla Client [https://filezilla-project.org/download.php?type=client](https://filezilla-project.org/download.php?type=client)
 
