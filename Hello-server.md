@@ -1,4 +1,4 @@
-Welcome to the marine-evolution-docs wiki!
+Welcome to the marine-evolution-docs Wiki!
 
 # About 🧬 🐚 🌊
 
