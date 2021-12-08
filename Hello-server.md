@@ -10,17 +10,23 @@ Welcome to the marine-evolution-docs Wiki!
 
 * Choose a username (based on your first and last name)
 
-* On your terminal type: ssh-keygen -t ecdsa -b 521 -C username@marine-evolution.naturalis.io
+* On your terminal type: ssh-keygen -t ecdsa -b 521 -C <your_username>@marine-evolution.naturalis.io
 
-* Enter a file in which to save the private key
+* Enter a file in which to save the private key (default: id_ecdsa)
 
 * Set a password 
 
 * Send your username and public key to paula.rsilva@naturalis.nl
 
-* To test connect to eduvpn [1] and type: ssh username@marine-evolution.naturalis.io
+* You will receive a confirmation email saying that your username and public key have been added to the server
 
-[1] [https://naturalis.eduvpn.nl/portal/home](https://naturalis.eduvpn.nl/portal/home) for help on edupvn please contact support@naturalis.nl
+# Login to the server using the SSH protocol
+
+* Install and connect to eduvpn: [https://naturalis.eduvpn.nl/portal/home](https://naturalis.eduvpn.nl/portal/home). For help on edupvn please contact support@naturalis.nl
+
+* On the terminal type: ssh <your_username>@marine-evolution.naturalis.io and enter your password
+
+* If you have problems connecting to the server please contact paula.rsilva@naturalis.nl
 
 # FTP client - transfers files to/from the server
 
