@@ -12,7 +12,7 @@ Welcome to the marine-evolution-docs Wiki!
 
 * On your terminal type: ssh-keygen -t ecdsa -b 521 -C <your_username>@marine-evolution.naturalis.io
 
-* Enter a file in which to save the private key (default: id_ecdsa)
+* Enter a file in which to save the private key (default: ~/.ssh/id_ecdsa)
 
 * Set a password 
 
@@ -24,7 +24,7 @@ Welcome to the marine-evolution-docs Wiki!
 
 * Install and connect to eduvpn: [https://naturalis.eduvpn.nl/portal/home](https://naturalis.eduvpn.nl/portal/home). For help on edupvn please contact support@naturalis.nl
 
-* On the terminal type: ssh <your_username>@marine-evolution.naturalis.io and enter your password
+* On the terminal type: ssh -i <your_path>/.ssh/<your_private_key> <your_username>@marine-evolution.naturalis.io and enter your password
 
 * If you have problems connecting to the server please contact paula.rsilva@naturalis.nl
 
