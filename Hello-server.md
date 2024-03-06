@@ -1,6 +1,6 @@
 Welcome to the marine-evolution-docs Wiki!
 
-# About 🧬 🐚 🌊
+# About 🧬 🐚 🐠 🐙 🐳 🌊
 
 * The marine-evolution server is currently available for members of the Marine Evolution & Ecology group at Naturalis.
 
