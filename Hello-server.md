@@ -2,7 +2,7 @@ Welcome to the marine-evolution-docs Wiki!
 
 # About 🧬 🐚 🐠 🐙 🐳 🌊
 
-* The marine-evolution server is currently available for members of the Marine Evolution & Ecology group at Naturalis.
+* The marine-evolution server is currently available for all members of the Marine Evolution & Ecology group at Naturalis.
 
 * Users must have login and email accounts @naturalis.nl. 
 
