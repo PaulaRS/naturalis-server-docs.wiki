@@ -2,21 +2,21 @@ Welcome to the marine-evolution-docs Wiki!
 
 # About 🧬 🐚 🌊
 
-* The marine-evolution server is currently available for members of the Plankton Diversity and Evolution group at Naturalis.
+* The marine-evolution server is currently available for members of the Marine Evolution & Ecology group at Naturalis.
 
-* Users must have login and email accounts from Naturalis. 
+* Users must have login and email accounts @naturalis.nl. 
 
 # Create account generating ssh key pair (Mac/Linux only)
 
-* Choose a username (based on your first and last name)
+* Choose a username (recommended: based on your first and last name)
 
-* On your terminal type: ssh-keygen -t ecdsa -b 521 -C <your_username>@marine-evolution.naturalis.io
+* On your terminal type: **ssh-keygen -t ecdsa -b 521 -C <your_username>@marine-evolution.naturalis.io**
 
 * Enter a file in which to save the private key (default: ~/.ssh/id_ecdsa)
 
 * Set a password 
 
-* Send your username and public key to paula.rsilva@naturalis.nl
+* Send an e-mail with your username and public key to paula.rsilva@naturalis.nl
 
 * You will receive a confirmation email saying that your username and public key have been added to the server
 
@@ -34,4 +34,4 @@ Welcome to the marine-evolution-docs Wiki!
 
 * Windows/Mac/Linux - Filezilla Client [https://filezilla-project.org/download.php?type=client](https://filezilla-project.org/download.php?type=client)
 
-These are my recommendation but any FTP client should be fine, including Mac/Linux built-in.
+These are our recommendations but any FTP client should work.
