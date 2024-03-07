@@ -1,4 +1,4 @@
-Welcome to the marine-evolution-docs Wiki!
+Welcome to the naturalis-server-docs Wiki!
 
 # About 🧬 🐚 🐠 🐙 🐳 🌊
 
